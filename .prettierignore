@@ -1,0 +1,7 @@
+# .prettierignore
+.next/
+build/
+node_modules/
+.env*
+next-env.d.ts
+auth.d.ts
